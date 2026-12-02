@@ -34,8 +34,8 @@ El tablero tiene cuatro secciones: **Exploración de datos** (tabla y métricas)
 
 1. Clonar el repositorio y entrar a la carpeta:
    ```bash
-   git clone https://github.com/USUARIO/REPOSITORIO.git
-   cd REPOSITORIO
+   git clone https://github.com/Jomeg/dashboard-attrition-ibm-hr.git
+   cd dashboard-attrition-ibm-hr
    ```
 2. (Opcional) Crear y activar un entorno virtual:
    ```bash
