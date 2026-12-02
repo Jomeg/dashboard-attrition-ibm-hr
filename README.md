@@ -1,6 +1,6 @@
 # ¿Por qué renuncian los empleados? Dashboard interactivo
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](ENLACE_STREAMLIT_PENDIENTE)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ftspedrayzottsqcs3wkuj.streamlit.app/)
 
 Dashboard interactivo hecho con **Streamlit** que comunica, a una audiencia no técnica, los resultados de un análisis exploratorio de datos (EDA) sobre la renuncia de empleados.
 
@@ -14,7 +14,7 @@ El tablero tiene cuatro secciones: **Exploración de datos** (tabla y métricas)
 
 ## Dashboard publicado
 
-**Enlace:** ENLACE_STREAMLIT_PENDIENTE
+**Enlace:** https://ftspedrayzottsqcs3wkuj.streamlit.app/
 
 ## Captura de pantalla
 
