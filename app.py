@@ -301,12 +301,20 @@ st.markdown(
 st.subheader("¿Qué significa?")
 st.markdown(
     "Las personas con sueldos bajos, de poca antigüedad y con horas extra son las que más se van. "
-    "Pero esto **no demuestra que el sueldo o las horas extra sean la causa**. En estos datos, el "
-    "nivel del cargo y el sueldo van casi de la mano (mientras más alto es el cargo, más se gana; "
-    "la relación es de 0,95 en una escala donde 1 significa que siempre ocurre así), y los cargos de "
-    "entrada, además de pagar menos, tienen empleados más nuevos. Por eso es posible que lo que pese "
-    "sea el tipo de cargo y no solo el dinero. Además, los datos son de un solo momento: no se ve "
-    "cuánto tardan en irse quienes hoy siguen en la empresa.")
+    "Pero esto **no demuestra que el sueldo o las horas extra sean la causa**.")
+# Texto reescrito en el ejercicio T4-C (corrige la causalidad y la jerga del texto generado por la IA)
+st.markdown(
+    "En estos datos, el nivel del cargo y el sueldo van casi de la mano: mientras más alto es el cargo, "
+    "más se gana (la relación es de 0,95 en una escala donde 1 significa que siempre ocurre así). "
+    "Esto describe cómo están los empleados hoy; no demuestra que ascender a una persona le vaya a "
+    "subir el sueldo en esa proporción, ni que otros factores pesen poco, porque aquí no se midieron. "
+    "En la práctica, el sueldo y el nivel del cargo no se pueden separar fácilmente: al comparar los "
+    "sueldos de quienes renuncian con los de quienes se quedan, conviene hacerlo dentro de un mismo nivel de cargo.")
+st.markdown(
+    "Además, los cargos de entrada pagan menos (unos 2.787 al mes frente a unos 5.502 del nivel siguiente) "
+    "y tienen empleados más nuevos (3,9 años frente a 6,8), así que es posible que lo que pese sea el "
+    "tipo de cargo y no solo el dinero. Y como los datos son de un solo momento, no se ve cuánto tardan "
+    "en irse quienes hoy siguen en la empresa.")
 
 st.subheader("¿Qué se recomendaría?")
 st.markdown(
